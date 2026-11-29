@@ -3,31 +3,31 @@ class Ensemble < Formula
   homepage "https://ensemblework.com/download"
   # Explicit: from the URLs Homebrew would read "64" (darwin-arm64), so upgrades never showed.
   # version_scheme 1 makes kegs installed as "64" count as outdated.
-  version "0.9.3"
+  version "0.9.4"
   version_scheme 1
   license "FSL-1.1-MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.3/ensemble-cli-0.9.3-darwin-arm64.tar.gz"
-      sha256 "382ac5cccef6a77f523be90fef01dba666016e80f2436c53422c8dd02bb70eec"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.4/ensemble-cli-0.9.4-darwin-arm64.tar.gz"
+      sha256 "a765c56e6f0a75c3f044a9eb354e7cda89a9b3c36cbc301ced948d4e8da81bf3"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.3/ensemble-cli-0.9.3-darwin-x64.tar.gz"
-      sha256 "442c148ccfb686a5ef388ce3062311861bee98b54546f723cdcca3c6f2fb900d"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.4/ensemble-cli-0.9.4-darwin-x64.tar.gz"
+      sha256 "b61eb9baaaa4d5bf89898bee98b6860de8e8ead68afa0c81cdcb35bc145cc2f2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.3/ensemble-cli-0.9.3-linux-arm64.tar.gz"
-      sha256 "b098e9f8031ff0aa928f85d17c88f54903b56ad46a1ea1f48adcbb1d2a96a55b"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.4/ensemble-cli-0.9.4-linux-arm64.tar.gz"
+      sha256 "d6e3f597ff55a2a6471550e11d19727aad30585a2b3692daac2c2c4d8d9ddd4a"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.3/ensemble-cli-0.9.3-linux-x64.tar.gz"
-      sha256 "de0072e945c3bca256e96473c833ff98621d973ef9af8296b1a6398db833ec33"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.4/ensemble-cli-0.9.4-linux-x64.tar.gz"
+      sha256 "c1cef682a3445151627a9878e1232d0d0fc08a32d07129f25796351014d23638"
     end
   end
 
