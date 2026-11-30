@@ -3,31 +3,31 @@ class Ensemble < Formula
   homepage "https://ensemblework.com/download"
   # Explicit: from the URLs Homebrew would read "64" (darwin-arm64), so upgrades never showed.
   # version_scheme 1 makes kegs installed as "64" count as outdated.
-  version "0.9.7"
+  version "0.9.8"
   version_scheme 1
   license "FSL-1.1-MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.7/ensemble-cli-0.9.7-darwin-arm64.tar.gz"
-      sha256 "d48fb1a37c8aa392f589a3007f5b9a3af1b63aac0e26b1a40df44cbff0525143"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.8/ensemble-cli-0.9.8-darwin-arm64.tar.gz"
+      sha256 "30a0d57f94d8ed8889f50eff5264e8aae1a1fa4e8ac0ee44f7a716f8c66eef4d"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.7/ensemble-cli-0.9.7-darwin-x64.tar.gz"
-      sha256 "3012d296217bee0d49565541752a782e660e020a5aefa263cb6467a225e273d0"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.8/ensemble-cli-0.9.8-darwin-x64.tar.gz"
+      sha256 "aeb7b319d99c5a3c864a0b44a7eaccf39c046ecb5ed6bdac995bc128b1a3b4e9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.7/ensemble-cli-0.9.7-linux-arm64.tar.gz"
-      sha256 "facf6bbc18554c68d1ca6e2d0ecf9ee0fd368302db6f5652bc98008d342db639"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.8/ensemble-cli-0.9.8-linux-arm64.tar.gz"
+      sha256 "348bcf63596906accdd17e842a9500ba2cd2c7df9e7ff41db7a6366f6ed9194d"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.7/ensemble-cli-0.9.7-linux-x64.tar.gz"
-      sha256 "e8eaa0ac3865f77a16875104e811cba423bfdb5e621679b061e2765eef0109d2"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.8/ensemble-cli-0.9.8-linux-x64.tar.gz"
+      sha256 "55c035b8636ddccc4f05724f5219d6609b46a1f60dd4d0635c50abda0bcdcbcb"
     end
   end
 
