@@ -3,31 +3,31 @@ class Ensemble < Formula
   homepage "https://ensemblework.com/download"
   # Explicit: from the URLs Homebrew would read "64" (darwin-arm64), so upgrades never showed.
   # version_scheme 1 makes kegs installed as "64" count as outdated.
-  version "0.9.10"
+  version "0.9.11"
   version_scheme 1
   license "FSL-1.1-MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.10/ensemble-cli-0.9.10-darwin-arm64.tar.gz"
-      sha256 "aabdba584caa7bc0fd5c7535ec4c8043984c8719a50c9ba170be4dba68fba172"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.11/ensemble-cli-0.9.11-darwin-arm64.tar.gz"
+      sha256 "9c85dd4123b97b47bc34c72599185f9443480c9586bc6d1ad70ad506d964ed57"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.10/ensemble-cli-0.9.10-darwin-x64.tar.gz"
-      sha256 "5aeff524c45938c0760faaa4e0e40279e4994d1d29d4101816a6efae4453dcb2"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.11/ensemble-cli-0.9.11-darwin-x64.tar.gz"
+      sha256 "83476f26621a97996c4f8d40309b5425097a21bb58150d7d135255506155e983"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.10/ensemble-cli-0.9.10-linux-arm64.tar.gz"
-      sha256 "fe51dcf9cb740c6e89c4573d767c922c6c2a43b0dc07e5c1ec33a42b42d149f5"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.11/ensemble-cli-0.9.11-linux-arm64.tar.gz"
+      sha256 "72556b62eec81d189b4a44361e942a4dc70cf801dd077113c1f36e5734d8376f"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.10/ensemble-cli-0.9.10-linux-x64.tar.gz"
-      sha256 "1994154bf537f9615918a4607ee48309f90fba26c1c3d84f2e24d1203cead308"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.11/ensemble-cli-0.9.11-linux-x64.tar.gz"
+      sha256 "44669c8f3aaad159e56f1bc241ebfdc82b49182e360e2c4d47c50f92dc24f511"
     end
   end
 
