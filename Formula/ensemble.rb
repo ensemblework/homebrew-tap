@@ -3,31 +3,31 @@ class Ensemble < Formula
   homepage "https://ensemblework.com/download"
   # Explicit: from the URLs Homebrew would read "64" (darwin-arm64), so upgrades never showed.
   # version_scheme 1 makes kegs installed as "64" count as outdated.
-  version "0.9.14"
+  version "0.9.15"
   version_scheme 1
   license "FSL-1.1-MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.14/ensemble-cli-0.9.14-darwin-arm64.tar.gz"
-      sha256 "f7332bf0c1cad15cba13ea4061ba1f712fd7a855c54a443337123f50904e1510"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.15/ensemble-cli-0.9.15-darwin-arm64.tar.gz"
+      sha256 "087ad80b3a75908616dfeb99213266191ad84abb6bc88f7070ef8764b3a6b532"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.14/ensemble-cli-0.9.14-darwin-x64.tar.gz"
-      sha256 "9f864c991f0213f304d57da2da1888d4771d71652dd38c3efe763fbe020c66b1"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.15/ensemble-cli-0.9.15-darwin-x64.tar.gz"
+      sha256 "130c6e7813a66eeee5468ae50725bbac5e674514432e74a223412d19c7364e22"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.14/ensemble-cli-0.9.14-linux-arm64.tar.gz"
-      sha256 "5739b04418522b4c247dd6c7b679a0c766b422305e9acba25027428519b9c103"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.15/ensemble-cli-0.9.15-linux-arm64.tar.gz"
+      sha256 "ece954abbfe6b046f01b7f551c6536e72e9e8bed051ddf00f82ca3012fca0e9f"
     end
 
     on_intel do
-      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.14/ensemble-cli-0.9.14-linux-x64.tar.gz"
-      sha256 "8e69f5eb39deb56b10e5fe1ef33fb77493876189b013eabdc18b0168e4d709fb"
+      url "https://github.com/ensemblework/ensemble/releases/download/cli-v0.9.15/ensemble-cli-0.9.15-linux-x64.tar.gz"
+      sha256 "dd030a38c42346d0d05a9c07c4768a1d7c3c7be7bb8e8e5d31ea41ee66f1ec3a"
     end
   end
 
